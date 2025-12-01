@@ -1,0 +1,19 @@
+# Sales Outlier Detection App - Dependencies
+# ==========================================
+
+# Core web framework
+streamlit>=1.28.0
+
+# Data manipulation
+pandas>=2.0.0
+numpy>=1.24.0
+
+# Excel file handling
+openpyxl>=3.1.0
+
+# Interactive visualizations
+plotly>=5.18.0
+
+# Optional: for enhanced Excel reading
+xlrd>=2.0.1
+
